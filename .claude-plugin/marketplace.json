@@ -1,0 +1,16 @@
+{
+  "name": "makmiau",
+  "description": "MakMiau, the cat in your Mac menu bar, for Claude Code",
+  "owner": {
+    "name": "Eugene",
+    "email": "hello@makmiau.com"
+  },
+  "plugins": [
+    {
+      "name": "makmiau",
+      "source": "./",
+      "description": "The cat in your Mac menu bar tells you when Claude Code has finished or is waiting for you. Needs the free MakMiau app.",
+      "category": "productivity"
+    }
+  ]
+}

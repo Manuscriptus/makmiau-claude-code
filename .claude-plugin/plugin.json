@@ -1,0 +1,23 @@
+{
+  "name": "makmiau",
+  "displayName": "MakMiau",
+  "version": "1.0.0",
+  "description": "The cat in your Mac menu bar tells you when Claude Code has finished or is waiting for you. Needs the free MakMiau app.",
+  "author": {
+    "name": "Eugene",
+    "email": "hello@makmiau.com",
+    "url": "https://makmiau.com/en/"
+  },
+  "homepage": "https://makmiau.com/en/",
+  "supportUrl": "https://github.com/Manuscriptus/makmiau-claude-code/issues",
+  "repository": "https://github.com/Manuscriptus/makmiau-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "macos",
+    "menu-bar",
+    "notifications",
+    "hooks",
+    "pet",
+    "cat"
+  ]
+}
