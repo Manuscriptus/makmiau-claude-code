@@ -48,6 +48,8 @@ The plugin is four hooks and [one short script](scripts/makmiau.sh). Claude Code
 
 That data includes your prompt and Claude's last message. The app looks at the last message to see if there's a question at the end, and doesn't save it. What reaches the cat is the session ID, the folder name and whether there was a question. It travels as a macOS notification between processes, so other apps on your Mac could read those three things too.
 
+The [privacy policy](https://makmiau.com/en/privacy/) covers the app and the website as well.
+
 ## Turning it off
 
 Untick "Listens to the terminal" in the cat's settings, or run `claude plugin uninstall makmiau@makmiau` in Terminal.
